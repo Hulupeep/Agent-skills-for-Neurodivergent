@@ -1,0 +1,9 @@
+{"dataDir":"./data/usage","level":"info","message":"Usage tracker initialized","service":"mcp-ui-probe","thresholds":{"enabled":true,"maxCost":100,"warnAt":10},"timestamp":"2025-10-21 23:33:06"}
+{"level":"info","message":"Usage tracking enabled for cost monitoring","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:06"}
+{"level":"info","message":"LLM available (OPENAI) - all features enabled","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:07"}
+{"dataDir":"./data/usage","level":"info","message":"Usage tracker initialized","service":"mcp-ui-probe","thresholds":{"enabled":true,"maxCost":100,"warnAt":10},"timestamp":"2025-10-21 23:33:07"}
+{"level":"info","message":"Usage tracking enabled for cost monitoring","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:07"}
+{"dataDir":"./data/usage","level":"info","message":"Usage tracker initialized","service":"mcp-ui-probe","thresholds":{"enabled":true,"maxCost":100,"warnAt":10},"timestamp":"2025-10-21 23:33:07"}
+{"level":"info","message":"Usage tracking enabled for cost monitoring","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:07"}
+{"level":"info","message":"Starting MCP UI Probe server...","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:07"}
+{"level":"info","message":"MCP UI Probe server started","service":"mcp-ui-probe","timestamp":"2025-10-21 23:33:07"}
